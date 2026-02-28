@@ -1,0 +1,15 @@
+:root { font-family: Inter, Arial, sans-serif; }
+body { margin: 0; background: #f5f7fb; color: #14213d; }
+header { display: flex; justify-content: space-between; padding: 1rem 2rem; background: white; border-bottom: 1px solid #ddd; }
+.logo { font-weight: 700; color: #14213d; text-decoration: none; }
+nav a { margin-left: 1rem; }
+main { max-width: 900px; margin: 1rem auto; padding: 0 1rem; }
+.card { background: white; border-radius: 12px; padding: 0.9rem; margin: 0.7rem 0; box-shadow: 0 2px 8px rgba(20,33,61,0.06); }
+.form { display: grid; gap: 0.8rem; }
+input, textarea, button { font: inherit; padding: 0.6rem; border-radius: 10px; border: 1px solid #cfd8e3; }
+button { border: none; background: #4d7cff; color: white; cursor: pointer; }
+.flashes { list-style: none; padding: 0; }
+.flashes li { background: #e7f0ff; border: 1px solid #abc8ff; padding: 0.7rem; border-radius: 8px; margin: 0.4rem 0; }
+.user-grid { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.user-chip { background: #edf2ff; padding: 0.4rem 0.6rem; border-radius: 999px; text-decoration: none; }
+.mine { border-left: 4px solid #4d7cff; }
